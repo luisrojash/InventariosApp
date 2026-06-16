@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="digital_key">Clave digital</string>
+    <string name="error_digital_key">Cantidad de dígitos incorrecta</string>
+    <string name="button_settings_description_no_connectivity_screen">Ver configuración</string>
+    <string name="title_no_connectivity_screen">Sin acceso a internet</string>
+    <string name="subtitle_no_connectivity_screen">Verifica que tu teléfono esté conectado a una red wifi o datos móviles.</string>
+    <string name="button_try_again_no_connectivity_screen">Volver a intentar</string>
+
+    <string name="sure_to_go_out">¿Estas seguro que quieres salir?</string>
+    <string name="your_lost_process">Al cerrar, perderás tu progreso.</string>
+    <string name="yes_btn">Si</string>
+    <string name="no_btn">No</string>
+
+    <string name="btn_continue">Continuar</string>
+    <string name="you_will_lose_your_progress">Al cerrar, perderás tu progreso.</string>
+</resources>
